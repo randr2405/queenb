@@ -3,7 +3,7 @@ import { Routes, Route, Link } from 'react-router-dom'
 import About from './About'
 import Portfolio from './Portfolio'
 import Bookings from './Bookings'
-import AdminDashboard from './AdminDashboard'
+import AdminDashboard from './Admindashboard'
 import './App.css'
 
 
