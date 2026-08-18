@@ -11,7 +11,7 @@ import {
   addDoc,
   Timestamp
 } from 'firebase/firestore';
-import './AdminDashboard.css';
+import './Admindashboard.css';
 
 const timeSlots = [
   '04:00 AM', '04:30 AM', '05:00 AM', '05:30 AM',
